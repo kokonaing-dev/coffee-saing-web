@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cozy Neighborhood Cafe & Bakery | Reserve & Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-icon">☕</span><span>Cozy Neighborhood Cafe & Bakery<small>Freshly Brewed Coffee & Homemade Pastries</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About Us</a><a class="active" href="review.html">Reserve & Contact</a>
+    </nav>
+  </header>
+
+  <main class="section contact-layout">
+    <div class="section-heading"><p class="eyebrow">We saved you a seat</p><h1>Reserve a Table</h1><p>Complete the form below with your reservation details.</p></div>
+    <form class="reservation-form" action="#" method="post">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+      <label for="guests">Number of Guests</label>
+      <select id="guests" name="guests" required>
+        <option value="">Choose number of guests</option>
+        <option>1 Person</option><option>2 People</option><option>3 People</option><option>4 People</option><option>5 or more</option>
+      </select>
+
+      <label for="date">Preferred Date</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="time">Preferred Time</label>
+      <input type="time" id="time" name="time" required>
+
+      <label for="requests">Special Requests</label>
+      <textarea id="requests" name="requests" rows="4" placeholder="Tell us about any special requests..."></textarea>
+
+      <button class="button form-button" type="submit">Book Table</button>
+      <p class="form-note">Demo form for the class project. Connect it to a booking service or backend to receive real reservations.</p>
+    </form>
+
+    <section class="contact-info">
+      <h2>Visit Our Cafe</h2>
+      <p><strong>Address:</strong> 123 New University Avenue Road, Yangon</p>
+      <p><strong>Phone:</strong> +959 4950-00123</p>
+      <p><strong>Email:</strong> hello@cozyneighborhoodcafe.com</p>
+      <p><strong>Hours:</strong> Mon–Thur, 9 AM–7 PM<br>Fri & Sat, 10 AM–8 PM</p>
+      <p><strong>Location:</strong> 📍 Cozy Neighborhood Cafe & Bakery<br>123 New University Avenue Road, Yangon</p>
+
+      <div class="map-placeholder">
+        <iframe
+          src="https://maps.google.com/maps?q=Yangon,Myanmar&output=embed"
+          width="100%"
+          height="400"
+          style="border: 0;"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+
+    </section>
+  </main>
+
+  <footer>© 2026 Cozy Neighborhood Cafe & Bakery | Made with love.</footer>
+  
+</body>
+</html>

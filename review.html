@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COFFEE SAING | Review & Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-icon">☕</span><span>COFFEE SAING<small>Cafe & Bakery</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About Us</a><a class="active" href="review.html">Reserve & Contact</a>
+    </nav>
+  </header>
+
+  <main class="section contact-layout review-layout">
+    <div class="section-heading"><p class="eyebrow">Your opinion matters</p><h1>Rate Us</h1><p>Tap the stars and tell us how we did — it only takes a few seconds.</p></div>
+
+    <form class="review-card" action="#thanks" method="get">
+      <div class="rv-shop">
+        <span class="rv-avatar">☕</span>
+        <div>
+          <strong>COFFEE SAING Cafe & Bakery</strong>
+          <small>Dine-in · 123 New University Avenue Road</small>
+        </div>
+      </div>
+
+      <h2 class="rv-question">How was your experience?</h2>
+
+      <!-- Stars are in reverse order so CSS "~" can light up every star to the left -->
+      <fieldset class="rv-stars">
+        <legend class="sr-only">Star rating</legend>
+        <input type="radio" id="star5" name="rating" value="5" required><label for="star5" title="Amazing">★</label>
+        <input type="radio" id="star4" name="rating" value="4"><label for="star4" title="Good">★</label>
+        <input type="radio" id="star3" name="rating" value="3"><label for="star3" title="Okay">★</label>
+        <input type="radio" id="star2" name="rating" value="2"><label for="star2" title="Bad">★</label>
+        <input type="radio" id="star1" name="rating" value="1"><label for="star1" title="Terrible">★</label>
+      </fieldset>
+
+      <p class="rv-mood">
+        <span class="m0">Tap a star to rate</span>
+        <span class="m1">😞 Terrible</span>
+        <span class="m2">😕 Bad</span>
+        <span class="m3">😐 Okay</span>
+        <span class="m4">🙂 Good</span>
+        <span class="m5">😍 Amazing!</span>
+      </p>
+
+      <div class="rv-details">
+        <div class="rv-tags rv-tags-good">
+          <p class="rv-label">What did you love?</p>
+          <input type="checkbox" id="g1" name="liked" value="Tasty coffee"><label for="g1">☕ Tasty coffee</label>
+          <input type="checkbox" id="g2" name="liked" value="Fresh pastries"><label for="g2">🥐 Fresh pastries</label>
+          <input type="checkbox" id="g3" name="liked" value="Friendly staff"><label for="g3">😊 Friendly staff</label>
+          <input type="checkbox" id="g4" name="liked" value="Cozy vibe"><label for="g4">🛋️ Cozy vibe</label>
+          <input type="checkbox" id="g5" name="liked" value="Fast service"><label for="g5">⚡ Fast service</label>
+          <input type="checkbox" id="g6" name="liked" value="Good value"><label for="g6">💰 Good value</label>
+        </div>
+
+        <div class="rv-tags rv-tags-bad">
+          <p class="rv-label">What could be better?</p>
+          <input type="checkbox" id="b1" name="improve" value="Taste"><label for="b1">Taste</label>
+          <input type="checkbox" id="b2" name="improve" value="Waiting time"><label for="b2">Waiting time</label>
+          <input type="checkbox" id="b3" name="improve" value="Staff attitude"><label for="b3">Staff attitude</label>
+          <input type="checkbox" id="b4" name="improve" value="Cleanliness"><label for="b4">Cleanliness</label>
+          <input type="checkbox" id="b5" name="improve" value="Price"><label for="b5">Price</label>
+          <input type="checkbox" id="b6" name="improve" value="Seating"><label for="b6">Seating</label>
+        </div>
+
+        <label class="rv-label" for="comment">Tell us more <small>(optional)</small></label>
+        <textarea id="comment" name="comment" rows="3" placeholder="Share details of your visit..."></textarea>
+
+        <label class="rv-label" for="name">Nick Name <small>(optional)</small></label>
+        <input type="text" id="name" name="name" placeholder="Enter your nick name">
+      </div>
+
+      <button class="button rv-submit" type="submit">Submit Review</button>
+      <p class="form-note">Demo form for the class project. Connect it to a backend to collect real reviews.</p>
+    </form>
+
+    <!-- Shown via :target after the form submits to #thanks -->
+    <div id="thanks" class="rv-thanks">
+      <div class="rv-thanks-box">
+        <div class="rv-thanks-icon">🎉</div>
+        <h2>Thank you!</h2>
+        <p>Your review helps us bake and brew better every day.</p>
+        <a class="button" href="review.html">Done</a>
+      </div>
+    </div>
+
+    <section class="contact-info">
+      <h2>Visit Our Cafe</h2>
+      <p><strong>Address:</strong> 123 New University Avenue Road, Yangon</p>
+      <p><strong>Phone:</strong> +959 4950-00123</p>
+      <p><strong>Email:</strong> hello@coffee.saing.com</p>
+      <p><strong>Hours:</strong> Mon–Thur, 9 AM–7 PM<br>Fri & Sat, 10 AM–8 PM</p>
+      <p><strong>Location:</strong> 📍 COFFEE SAING Cafe & Bakery<br>123 New University Avenue Road, Yangon</p>
+
+      <div class="map-placeholder">
+        <iframe
+          src="https://maps.google.com/maps?q=Yangon,Myanmar&output=embed"
+          width="100%"
+          height="400"
+          style="border: 0;"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+
+    </section>
+  </main>
+
+  <footer>© 2026 COFFEE SAING Cafe & Bakery | Made with love.</footer>
+  
+</body>
+</html>
